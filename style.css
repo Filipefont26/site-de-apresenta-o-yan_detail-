@@ -1,0 +1,134 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #111;
+  color: #fff;
+}
+
+
+.navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background-color: #000;
+  z-index: 1000;
+  padding: 10px 0;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.5);
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: #d4af37;
+  font-weight: bold;
+  font-size: 1rem;
+  transition: color 0.3s;
+}
+
+.navbar a:hover {
+  color: #fff;
+}
+
+
+header {
+  margin-top: 60px;
+  text-align: center;
+}
+
+.banner-logo {
+  width: 100%;
+  max-height: 300px;
+  object-fit: cover;
+}
+
+
+.galeria {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  padding: 20px;
+  gap: 15px;
+  background-color: #1a1a1a;
+}
+
+.galeria img {
+  width: 300px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 10px;
+  border: 2px solid #333;
+}
+
+
+section {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+h2 {
+  color: #d4af37;
+  margin-bottom: 20px;
+}
+
+.container-secoes {
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+  flex-wrap: wrap;
+  padding: 60px 20px;
+  background-color: #111;
+  color: white;
+}
+
+.servicos, .contato {
+  background-color: #1a1a1a;
+  border-radius: 10px;
+  padding: 30px 25px;
+  width: 100%;
+  max-width: 400px;
+  box-shadow: 0 0 15px rgba(255,255,255,0.05);
+  text-align: left;
+}
+
+.servicos ul {
+  list-style: none;
+  padding-left: 0;
+  font-size: 1.1em;
+}
+
+.servicos li {
+  margin-bottom: 8px;
+}
+
+.domicilio {
+  margin-top: 20px;
+  font-weight: bold;
+  color: #00ff99;
+}
+
+.contato p {
+  margin-bottom: 10px;
+}
+
+
+
+footer {
+  background: #000;
+  padding: 15px;
+  font-size: 0.9em;
+  color: #888;
+  text-align: center;
+}
+
